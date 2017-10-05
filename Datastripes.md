@@ -26,5 +26,7 @@ For Boolean columns, `false` is represented as a red line on the left and `true`
 # Interaction
 
 ## Sorting
+Click on the header of a column to sort by that column.
 
 ## Selection
+Drag through the rows in the detail section to select them.  The selection is highlighted in yellow, and the selection overviews update while you drag.
