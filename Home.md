@@ -1,3 +1,4 @@
+![](https://github.com/carlmanaster/datastripes-canvas/blob/master/screenshots/full-chart.png)
 # Introduction
 Data Stripes is a tool for exploring tabular multivariate datasets.  Its basic idea is that correlations are easy to identify in sorted data, so it makes it easy to sort and uses a dense representation which shows you more data at once.
 
