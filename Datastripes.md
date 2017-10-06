@@ -3,6 +3,8 @@
 # Introduction
 Data Stripes is a tool for exploring tabular multivariate datasets.  Its basic idea is that correlations are easy to identify in sorted data, so it makes it easy to sort and uses a dense representation which shows you more data at once.
 
+Try it out [here](https://carlmanaster.github.io/datastripes-canvas/index.html)
+
 # Limits
 Your dataset shouldn't have more than about 2,000 rows or 30 columns.  These limits are only based on screen dimensions; there are no performance issues with larger datasets.  Larger monitors can accommodate larger datasets.
 
